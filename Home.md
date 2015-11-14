@@ -24,8 +24,8 @@ Screenshots
 
 ### Latte syntax
 
-![Latte syntax](images/latte.png)
+![Latte syntax](https://github.com/fpob/nette.vim/wiki/images/latte.png)
 
 ### NEON syntax
 
-![NEON syntax](images/neon.png)
+![NEON syntax](https://github.com/fpob/nette.vim/wiki/images/neon.png)
